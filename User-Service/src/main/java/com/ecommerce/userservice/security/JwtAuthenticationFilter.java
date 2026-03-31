@@ -1,5 +1,6 @@
 package com.ecommerce.userservice.security;
 
+import com.ecommerce.userservice.service.serviceImpl.CustomUserDetailsService;
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServletRequest;
